@@ -1,5 +1,5 @@
 # Path to your oh-my-bash installation.
-export OSH=/home/taylor/.oh-my-bash
+export OSH="$HOME/.oh-my-bash"
 
 # Set name of the theme to load. Optionally, if you set this to "random"
 # it'll load a random theme each time that oh-my-bash is loaded.
@@ -108,3 +108,5 @@ if [ -f ~/env/extra-aliases.sh ]; then
 fi
 
 source ~/docker/aliases.sh
+
+eval "$(starship init bash)"
